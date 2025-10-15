@@ -20,20 +20,6 @@ Cloud Ready: Artifacts and models can be synced to AWS S3.
 
 Docker Compatible: Easily containerize and deploy.
 
-🛠️ Installation
-1. Clone the Repository
-git clone https://github.com/Dhanugupta0/phishing-website-detection.git
-cd phishing-website-detection
-
-2. Create and Activate a Virtual Environment
-python3 -m venv venv
-source venv/bin/activate
-
-3. Install Dependencies
-pip install -r requirements.txt
-
-4. Set up Environment Variables
-
 Create a .env file in the root directory and add your configuration, for example:
 
 MONGO_URI=<your_mongodb_connection_string>
@@ -90,4 +76,3 @@ Can be deployed to any cloud provider supporting Docker
 ✨ Contributing
 
 Contributions are welcome! Feel free to open issues or submit pull requests.
-"# Phishing-Website-Detection1" 

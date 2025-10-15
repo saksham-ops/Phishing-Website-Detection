@@ -30,7 +30,6 @@ AWS_SECRET_ACCESS_KEY=<your_aws_secret>
 Start the FastAPI Server
 uvicorn main:app --reload
 
-
 Visit: http://127.0.0.1:8000/docs to access the interactive API documentation.
 
 Make Predictions
